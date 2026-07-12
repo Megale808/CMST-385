@@ -2,25 +2,67 @@
 <html>
 <head>
 <title>CMST-386 </title>
+<link rel="stylesheet" href="css/mycss.css">
 </head>
 <body>
     <h1>CMST-386 Project 1</h1>
-       <div>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="project1.html">Project 1</a></li>
-            </ul>
-        </div>
+        <div class="navbar">
+  <a href="index.html">Home</a>
+  <div class="dropdown">
+    <button class="dropbtn">Project 1
+        
+      <i class="fa fa-caret-down"></i>
+      <a href="project1.html"></a>
+    </button>
+    <div class="dropdown-content">
+      <a href="gallery.html">gallery</a>
+    </div>
+  </div>
+</div>  
         <div>
             <h2>PhotoGallery</h2>
             <p>Visible content goes here.</p>
-            <div>
-                <ul>
-                    <li><a href="image1.html">Image 1</a></li>
-                    <li><a href="image2.html">Image 2</a></li>
-                    <li><a href="image3.html">Image 3</a></li>
-                </ul>
+            <div class="gallery-content">
+                <div class="gallery-item">
+                    <a href="images/Wildcat_images2.jpg" target="_blank">
+                    <img src="images/Wildcat_images2.jpg"
+                        alt="Green Wildcat ATV"
+                        width="300"
+                        height="200">
+                    <figcaption class="description">
+                        <h3>Wildcat</h3>
+                    </figcaption>
+                </div>
+                    </a>
+                    
+                <div class="gallery-item">
+                    <img src="images/Wildcat_image1.jpg" alt="ATV Image Green" width="600" height="400" >
+                    <a target="_blank" href="../images/Wildcat_image1.jpg" width="300px" height="200px" >
+                         <figcaption class="description">
+                        <h3>Wildcat</h3>
+                    </figcaption>
+                </a>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/Wildcat_images4.jpg" alt="ATV Image Green" width="600" height="400" >
+                    <a target="_blank" href="../images/Wildcat_images4.jpg" width="300px" height="200px" >
+                         <figcaption class="description">
+                        <h3>Wildcat</h3>
+                    </figcaption>
+                </a>
+                </div>
+                  <div class="gallery-item">
+                    <img src="images/Wildcat_images3.jpg" alt="ATV Image Green" width="600" height="400" >
+                    <a target="_blank" href="../images/Wildcat_images3.jpg" width="300px" height="200px" >
+                         <figcaption class="description">
+                        <h3>Wildcat</h3>
+                    </figcaption>
+                </a>
+                </div>
             </div>
         </div>
-</body>
+</body><br>
+<footer>
+    <p> &copy; 2026 CMST-386. All rights reserved| Roger Lee.</p>
+</footer>
 </html>
