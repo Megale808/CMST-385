@@ -8,6 +8,11 @@
 <meta name="author" content="Roger Lee">
 <title>CMST-386 Project 1</title>
 <link rel="stylesheet" href="../project3/css/mycss.css">
+<!-- LESS source file: <link rel="stylesheet/less" type="text/css" href="css/mycss.less"> How I implemented LESS: I created a LESS source file named mycss.less and used the LESS command-line compiler 
+ to convert it into a regular CSS file named mycss.css. I opened the terminal in my project folder and executed the following command: lessc css/mycss.less css/mycss.css This command compiled the LESS 
+ code into CSS that web browsers can understand. I linked the compiled mycss.css file to my HTML page and commented out the mycss.less link because the browser only needs to load the finished CSS file.
+  In my LESS file, I used the @spacing variable to create reusable spacing values. I also used mathematical operators to calculate padding, gaps, and font sizes. I created a button mixin for reusable 
+  button styling and used the lighten() and darken() functions to create gradient colors. -->
 </head>
 <body>
     <header>
@@ -59,11 +64,22 @@
        into three equal sections. Nesting allows selectors to be nested inside of other selectors. It can help demonstrate the relationship between HTML elements such as navigation links that are 
        located inside a navigation bar. All of these mechanisms allow for less repeated code and an easier to update stylesheet. </p>
     </div>
-    div class="content-items">
+    <div class="content-items">
       <h2> How I Implemented LESS</h2>
-      
+        <p> I used LESS in my stylesheet to make my CSS more reusable and easier to maintain. I created the variable `@spacing` and assigned it a value of `10px`. I reused this variable throughout the stylesheet for padding,
+          gaps, and font sizes. For example, `gap: @spacing * 2;` calculates a gap of 20 pixels, while `font-size: @spacing + 8;` calculates a font size of 18 pixels. These examples demonstrate the use of LESS mathematical 
+          operators.</p>
+
+        <p> I also created a mixin named `.button-style()`. The mixin contains reusable button properties, including a gradient background, text color, padding, border radius, font size, and cursor style. Inside the mixin, 
+          I used the LESS `lighten()` and `darken()` functions to generate lighter and darker versions of a primary color. However, the mixin must be added to a selector, such as `.cta-button`, before its styles will appear 
+          in the compiled CSS. </p>
+
+        <p> I also used the LESS `&:extend()` feature in the `h2` selector. This allows the `h2` element to inherit the properties from the `.style` class. Overall, my LESS file demonstrates variables, mixins, functions, 
+          mathematical operators, and selector extension.</p>
   </div>
-  <a href="#top">Back to Top</a>
+  <div class='back-to-top'>
+    <a href="#top">Back to Top</a>
+  </div>
 </main>
 <script>
     const menuToggle = document.querySelector(".menu-toggle");
