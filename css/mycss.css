@@ -1,10 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet');
+
+@media (max-width:768px){
+body {
+    background-color: darkgray;
+    color: white;
+  }
+
+}
+
+@media (max-width:480px){
+  body {
+    background-color: lightgray;
+    color: white;
+  }
+}
+
+body{
+font-family: "Playfair Display", serif;
+}
+
 /* Navbar container */
 .navbar {
   overflow: hidden;
   background-color: #333;
   font-family: Arial;
 }
-
 /* Links inside the navbar */
 .navbar a {
   float: left;
@@ -14,29 +34,25 @@
   padding: 14px 16px;
   text-decoration: none;
 }
-
 /* The dropdown container */
 .dropdown {
   float: left;
   overflow: hidden;
 }
-
-
 /* Add a red background color to navbar links on hover */
-.navbar a:hover, .dropdown:hover .dropbtn {
+.navbar a:hover,
+.dropdown:hover .dropbtn {
   background-color: red;
 }
-
 /* Dropdown content (hidden by default) */
 .dropdown-content {
   display: none;
   position: static;
   background-color: #f9f9f9;
   min-width: 160px;
-  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
   z-index: 1;
 }
-
 /* Links inside the dropdown */
 .dropdown-content a {
   float: none;
@@ -46,75 +62,119 @@
   display: block;
   text-align: left;
 }
-
 /* Add a grey background color to dropdown links on hover */
 .dropdown-content a:hover {
   background-color: #ddd;
 }
-
 /* Show the dropdown menu on hover */
 .dropdown:hover .dropdown-content {
   display: block;
 }
-
 .content {
   padding: 16px;
   margin-top: 50px;
   margin-bottom: 50px;
 }
-
 .list-content li {
   padding: 10px;
   list-style: none;
-  display:inline;
-  
+  display: inline;
 }
 div.gallery-content {
   display: flex;
   flex-wrap: wrap;
-  justify-content:center;
+  justify-content: center;
 }
-
 div.gallery-item {
   margin: 50px;
   border: 1px solid #ccc;
   width: 150px;
-
 }
-.gallery-item h3{
+.gallery-item h3 {
   text-align: center;
 }
-
 div.gallery-item:hover {
   border: 1px solid #777;
 }
-
 div.gallery-item img {
   width: 100%;
   height: auto;
   justify-content: center;
 }
-
 div.gallery-item div.description {
   padding: 15px;
   text-align: center;
 }
-
 footer {
   background-color: #333;
   color: white;
   text-align: center;
   padding: 10px;
 }
-
 /* CSS for index.html */
-
-.container h1{
+.container h1 {
   text-decoration: underline;
 }
-
-.container ul li{
-  list-style-type:none;
+.container ul li {
+  list-style-type: none;
   padding: 10px;
   display: inline;
 }
+.reactiveBtn {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+.cta-button {
+  background:linear-gradient(to right, #4facfe, #00f2fe);
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  justify-content: center;
+  border-radius: 5px;
+}
+
+.breadcrumbNav ul {
+  list-style: none;
+  display: flex;
+  padding: 0;
+  margin: 20px 0;
+}
+.breadcrumbNav ul li {
+  display: inline;
+  margin-right: 5px;
+  font-size: 14px;
+}
+
+.breadcrumbNav ul li+li::before {
+  content: ">";
+  margin-right: 5px;
+}
+
+.breadcrumbNav li a{
+  color: #0a5ca8;
+  text-decoration: none;
+}
+
+.breadcrumbNav li a:hover {
+  color: #01447e;
+
+  text-decoration: underline;
+}
+
+.content-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+
+
+

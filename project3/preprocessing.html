@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Roger lee's project use best practices in website design in organizing web pages using(FTP), while implementing basic SEO and accessibility for user engagement.">
+<meta name="keywords" content="Roger lee's Website, CMST 386, Project 1">
+<meta name="author" content="Roger Lee">
+<title>CMST-386 Project 1</title>
+<link rel="stylesheet" href="../project3/css/mycss.css">
+</head>
+<body>
+    <header>
+    <div>
+        <h1> CMST-386 Project 3 - Preprocessing</h1>
+      </div> 
+    </header>
+<Nav class="navbar">
+  <nav class="navbar">
+    <button class="menu-toggle" type="button">
+        &#9776;
+    </button>
+
+    <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../project1.html">Project 1</a></li>
+        <li><a href="../project2/project2.html">Project 2</a></li>
+        <li><a href="project3.html">Project 3</a></li>
+    </ul>
+</nav>
+</nav>
+<main>
+  <div class="breadcrumbNav">
+    <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="project3.html">Project 3</a></li>
+        <li><a href="preprocessing.html">Preprocessing</a></li>
+    </ul>
+</div> 
+  <div class="content-container">
+  <div class="content-items">
+      <h2> Client-Side vs. Server-Side Preprocessing</h2>
+      <p>CSS preprocessing can take place on either the client side or server side. Client-side preprocessing happens in the visitor's web browser. A web page can link to a 
+      LESS file and include the Less.js JavaScript library, which converts the LESS code into CSS when the page opens. This method is quick to implement but can cause a
+      website to run slowly because the browser needs to compile the code.</p>
+
+      <p>Server-side or development-side preprocessing turns the LESS file into a normal CSS file before the web page is published. You can use Visual Studio Code with a 
+        LESS compiler extension, CodeKit, Prepros, or the LESS command-line tool to convert the file. This technique is preferred because only the finished CSS file needs to load.</p>
+  </div>
+    <div class="content-items">
+      <h2> LESS Mechanisms</h2>
+      <p>LESS has features that help make CSS easier to organize, reuse and maintain. Variables can be used to store reusable values such as colors, fonts, margins and screen sizes. For instance,
+       @primary-color: #174a7e; can be created as a variable to be reused in the stylesheet. .</p>
+
+      <p>Mixins allow reusable groups of CSS properties.  Borders, buttons, and rounded corners are examples of mixins that can be created to include styles that are reused throughout the stylesheet. 
+      Functions allow specific tasks to be performed that return a value. LESS has built-in functions such as lighten(), darken(), and percentage(). </p>
+
+      <p>Operators allow mathematical calculations to be performed.  Addition, subtraction, multiplication and division can be used. For instance, width: 100% / 3; can be used to divide a container 
+       into three equal sections. Nesting allows selectors to be nested inside of other selectors. It can help demonstrate the relationship between HTML elements such as navigation links that are 
+       located inside a navigation bar. All of these mechanisms allow for less repeated code and an easier to update stylesheet. </p>
+    </div>
+  </div>
+</main>
+<script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("active");
+
+        const menuIsOpen = navLinks.classList.contains("active");
+        menuToggle.setAttribute("aria-expanded", menuIsOpen);
+    });
+</script>       
+</body>    
+<footer>
+    <p> &copy; 2026 CMST-386. All rights reserved| Roger Lee.</p>
+</footer>
+
+</html> 

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CMST 386 Project 3 covering responsive design, Google Analytics, and CSS preprocessing.">
+    <meta name="keywords" content="responsive design, Google Analytics, LESS, preprocessing, CMST 386">
+    <meta name="author" content="Roger Lee">
+<title>CMST-386 Project 3</title>
+<link rel="stylesheet" href="../project3/css/mycss.css">
+</head>
+<body>
+    <header>
+    <div>
+        <h1> CMST-386 Project 3</h1>
+      </div> 
+    </header>
+<Nav class="navbar">
+  <nav class="navbar">
+    <button class="menu-toggle" type="button">
+        &#9776;
+    </button>
+
+    <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../project1.html">Project 1</a></li>
+        <li><a href="../project2/project2.html">Project 2</a></li>
+        <li><a href="project3.html">Project 3</a></li>
+    </ul>
+</nav>
+</nav>
+<main>  
+<div class="breadcrumbNav">
+    <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="project3.html">Project 3</a></li>
+    </ul>
+</div> 
+<div class="content-container">
+   <div class="content-items">    
+    <h2> The Importance of Responsive Design and Its Impact on the Target Audience.</h2>
+    <p>Responsive design ensures your website looks great and functions properly across all device dimensions. From desktop monitors to mobile phones. Responsive design 
+       means you do not need separate sites to accommodate tablets or smartphones. When you apply responsive web design principles your content will resize itself accordingly.
+       Given that over half of all online browsing originates from mobile devices, a mobile-responsive website is essential. If someone visits your website from their phone and can’t
+       see your content clearly or has to pinch and zoom, scroll horizontally or wait for your pages to load they will find a website that works on their phone.
+       Making your website responsive allows users from all devices to have an optimal web browsing experience. Simple things like easy site navigation, readability 
+       (no pinching and zooming or horizontal scrolling) and faster page loading make your website more accessible to everyone. </p>
+    </div>
+
+    <div class="content-items">
+    <h2> Google Analytics</h2>
+    <p> Google Analytics (GA) is Google's proprietary web analytics service. Google Analytics tracks and reports website traffic. It allows you to know how visitors find your website, how they use it,
+        and what they do once they arrive. Businesses and organizations use Google Analytics to know how well their websites are doing. It helps determine which pages are popular and whether their 
+        marketing campaigns are effective. GA tracks visitor counts, how they found your site, basic user demographics, what type of device they are using, how long they spend on each page, and more. 
+        Website owners can even track important actions, sometimes referred to as conversions. This can include completing a purchase, filling out a form, or signing up for a newsletter. Once site 
+        owners understand how their site is currently working, they can begin to make improvements to their site's content, navigation, marketing strategies, and overall user experience. They can use 
+        their analytics to watch trends, fix usability problems, and develop a website that engages and reaches their target audience..</p>
+    </div>
+
+    <div class="content-items">
+    <h3>Types of Google Analytics Reports</h3>
+    <ul>
+        <li>Real-Time Reports: The Realtime report shows what is happening on your website at the current moment.
+            It displays active users, the pages they are viewing, their locations, traffic sources, and the events they are triggering. 
+            This report is useful for testing new content or monitoring live marketing campaigns.</li>
+        <li>Acquisition Report:The Acquisition report explains how visitors found your website. It categorizes traffic into sources such as 
+            organic search, direct visits, referrals, social media, email, and paid advertising. This report helps determine which marketing 
+            channels are bringing the most visitors and which campaigns are the most successful. </li>
+        <li>Engagement Report: The Engagement report measures how visitors interact with your website after they arrive. It tracks metrics such as page views,
+            average engagement time, events, conversions, and the most popular pages. This information helps identify which content is performing well and where improvements can be made.</li>
+        <li>Demographics Report: The Demographics report provides information about your audience, including age, gender, language, interests, and geographic location. Understanding these c
+            haracteristics allows website owners to create content and marketing strategies that better match their target audience.</li>
+    </ul>
+    </div>
+</div> 
+    <section class="call-to-action">
+    <div class="reactiveBtn">
+        <button class="cta-button" onclick="window.location.href='preprocessing.html'"> Learn Preprocessing</button>
+    </div>
+    </section>   
+
+</main> 
+<script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("active");
+
+        const menuIsOpen = navLinks.classList.contains("active");
+        menuToggle.setAttribute("aria-expanded", menuIsOpen);
+    });
+</script>
+</body>   
+<footer>
+    <p> &copy; 2026 CMST-386. All rights reserved| Roger Lee.</p>
+</footer>
+
+</html> 
