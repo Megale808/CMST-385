@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>Dough Haus | Customer Reviews</title>
+
+    <meta name="description" content="Visit Dough Haus in Newport News, Virginia for freshly made doughnuts, handcrafted pizza, specialty coffee, and delicious baked treats. Explore our menu, seasonal specials, events, and more.">
+
+    <meta name="keywords" content="Dough Haus, Dough Haus Newport News, doughnuts, donuts, pizza, coffee, bakery, breakfast, lunch, specialty doughnuts, handcrafted pizza, local bakery, Newport News VA, Hampton Roads restaurant">
+
+    <meta name="author" content="Roger Lee">
+
+    <meta name="copyright" content="© 2026 Roger Lee. All Rights Reserved.">
+
+    <meta name="robots" content="index, follow">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/mycss.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+<div class="content-wrapper">
+     <div class="image-container">
+        <img src="../project4/images/backgroundImageDH.jpg" alt="Dough Haus Logo">
+    </div>
+    <div class="logo_header">
+        <div class="logo">
+            <img src="../project4/images/DoughHaus_Logo.jpg" alt="Dough Haus Logo">
+        </div>
+        <div class="header">
+            <h1>Customer Review</h1>
+        </div>
+        <div class="contact-info">
+            <img src="../project4/images/phone_icon.jpg" alt="Phone Icon" class="phone-icon">
+            <div class="phone-number" style="margin-left: 14px;">Order Online</div>
+        </div>
+    </div>
+    <div class="nav">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="specialty.html">Specialty Items</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="events.html">Events</a>
+        <a href="contact.html">Contact</a>
+</div>
+
+   
+<main class="catering-page">
+
+        <section class="catering-introduction">
+            <h2>Catering Services</h2>
+
+            <p>
+                Dough Haus offers simple catering options for birthdays,
+                office meetings, school activities, family gatherings,
+                and community events. Customers can request doughnuts,
+                pizza, coffee, breakfast items, and specialty treats for
+                groups of different sizes.
+            </p>
+        </section>
+
+        <section class="catering-options">
+            <h2>Catering Options</h2>
+
+            <div class="catering-card-container">
+
+                <article class="catering-card">
+                    <i class="fa-solid fa-cookie-bite"
+                       aria-hidden="true"></i>
+
+                    <h3>Doughnut Boxes</h3>
+
+                    <p>
+                        Choose from classic, specialty, or seasonal
+                        doughnuts for parties, meetings, and celebrations.
+                    </p>
+                </article>
+
+                <article class="catering-card">
+                    <i class="fa-solid fa-pizza-slice"
+                       aria-hidden="true"></i>
+
+                    <h3>Pizza Packages</h3>
+
+                    <p>
+                        Order handcrafted pizzas for office lunches,
+                        school functions, birthdays, and community events.
+                    </p>
+                </article>
+
+                <article class="catering-card">
+                    <i class="fa-solid fa-mug-hot"
+                       aria-hidden="true"></i>
+
+                    <h3>Breakfast and Coffee</h3>
+
+                    <p>
+                        Provide guests with coffee, breakfast items,
+                        pastries, and doughnuts for morning events.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="catering-information">
+            <h2>How Catering Works</h2>
+
+            <p>
+                Catering orders should be requested in advance so the
+                Dough Haus team has enough time to prepare the food.
+                Available items, prices, pickup times, and order sizes
+                may vary. After the request form is submitted, a team
+                member will contact the customer to discuss the order.
+            </p>
+
+            <ul>
+                <li>Submit the catering request form.</li>
+                <li>Select the event type and food options.</li>
+                <li>Provide the event date and expected number of guests.</li>
+                <li>Wait for confirmation from the Dough Haus team.</li>
+            </ul>
+        </section>
+
+        <section class="catering-form-section">
+            <h2>Request Catering Information</h2>
+
+            <p>
+                Complete the form below to tell us about your event.
+                Required fields are marked with an asterisk.
+            </p>
+
+            <form id="catering-form"
+                  action="mailto:hello@doughhaus.com"
+                  method="post"
+                  enctype="text/plain">
+
+                <fieldset>
+                    <legend>Customer Information</legend>
+
+                    <label for="customer-name">Full Name *</label>
+
+                    <input type="text"
+                           id="customer-name"
+                           name="customer-name"
+                           placeholder="Enter your full name"
+                           tabindex="1"
+                           required>
+
+                    <label for="customer-email">Email Address *</label>
+
+                    <input type="email"
+                           id="customer-email"
+                           name="customer-email"
+                           placeholder="Enter your email address"
+                           tabindex="2"
+                           required>
+
+                    <label for="customer-phone">Phone Number</label>
+
+                    <input type="tel"
+                           id="customer-phone"
+                           name="customer-phone"
+                           placeholder="Enter your phone number"
+                           tabindex="3">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Event Information</legend>
+
+                    <label for="event-type">Type of Event *</label>
+
+                    <select id="event-type"
+                            name="event-type"
+                            tabindex="4"
+                            required>
+
+                        <option value="">Select an event type</option>
+                        <option value="birthday">Birthday Party</option>
+                        <option value="office">Office Meeting</option>
+                        <option value="school">School Event</option>
+                        <option value="community">Community Event</option>
+                        <option value="family">Family Gathering</option>
+                        <option value="other">Other</option>
+
+                    </select>
+
+                    <label for="event-date">Event Date *</label>
+
+                    <input type="date"
+                           id="event-date"
+                           name="event-date"
+                           tabindex="5"
+                           required>
+
+                    <label for="guest-count">Number of Guests</label>
+
+                    <input type="number"
+                           id="guest-count"
+                           name="guest-count"
+                           min="1"
+                           placeholder="Enter the expected number of guests"
+                           tabindex="6">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Catering Choices</legend>
+
+                    <p>Which items are you interested in?</p>
+
+                    <div class="catering-choice">
+                        <input type="checkbox"
+                               id="choice-doughnuts"
+                               name="catering-choice"
+                               value="doughnuts"
+                               tabindex="7">
+
+                        <label for="choice-doughnuts">Doughnut Boxes</label>
+                    </div>
+
+                    <div class="catering-choice">
+                        <input type="checkbox"
+                               id="choice-pizza"
+                               name="catering-choice"
+                               value="pizza"
+                               tabindex="8">
+
+                        <label for="choice-pizza">Pizza Packages</label>
+                    </div>
+
+                    <div class="catering-choice">
+                        <input type="checkbox"
+                               id="choice-breakfast"
+                               name="catering-choice"
+                               value="breakfast"
+                               tabindex="9">
+
+                        <label for="choice-breakfast">
+                            Breakfast and Coffee
+                        </label>
+                    </div>
+
+                    <p>How would you like to receive your order?</p>
+
+                    <div class="catering-choice">
+                        <input type="radio"
+                               id="order-pickup"
+                               name="order-method"
+                               value="pickup"
+                               tabindex="10">
+
+                        <label for="order-pickup">Pickup</label>
+                    </div>
+
+                    <div class="catering-choice">
+                        <input type="radio"
+                               id="order-delivery"
+                               name="order-method"
+                               value="delivery"
+                               tabindex="11">
+
+                        <label for="order-delivery">
+                            Delivery information requested
+                        </label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Additional Details</legend>
+
+                    <label for="event-message">
+                        Tell Us About Your Event *
+                    </label>
+
+                    <textarea id="event-message"
+                              name="event-message"
+                              rows="6"
+                              placeholder="Describe your event, food needs, and any special requests"
+                              tabindex="12"
+                              required></textarea>
+                </fieldset>
+
+                <button type="submit" tabindex="13">
+                    Submit Catering Request
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <section class="footer-column">
+                <h2>Dough Haus</h2>
+
+                <p>
+                    Fresh doughnuts, handcrafted pizza and great coffee
+                    in Newport News, Virginia.
+                </p>
+            </section>
+
+            <section class="footer-column">
+                <h2>Quick Links</h2>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="specialty.html">Specialty Items</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </section>
+
+            <section class="footer-column">
+                <h2>Contact Us</h2>
+
+                <p>
+                    <i class="fa-solid fa-phone"
+                       aria-hidden="true"></i>
+                    (757) 555-1234
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope"
+                       aria-hidden="true"></i>
+                    hello@doughhaus.com
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"
+                       aria-hidden="true"></i>
+                    Newport News, Virginia
+                </p>
+            </section>
+
+            <section class="footer-column">
+                <h2>Follow Us</h2>
+
+                <div class="social-icons">
+
+                    <a href="#"
+                       aria-label="Visit Dough Haus on Facebook">
+                        <i class="fa-brands fa-facebook-f"
+                           aria-hidden="true"></i>
+                    </a>
+
+                    <a href="#"
+                       aria-label="Visit Dough Haus on Instagram">
+                        <i class="fa-brands fa-instagram"
+                           aria-hidden="true"></i>
+                    </a>
+
+                    <a href="#"
+                       aria-label="Visit Dough Haus on TikTok">
+                        <i class="fa-brands fa-tiktok"
+                           aria-hidden="true"></i>
+                    </a>
+
+                </div>
+            </section>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 Dough Haus. All Rights Reserved.
+            </p>
+
+            <p>
+                <a href="privacy.html">Privacy Policy</a>
+            </p>
+
+            <p id="current-date-time">
+                Current date and time
+            </p>
+
+        </div>
+
+    </footer>
+
+<script>
+        function displayDateTime() {
+            const currentDate = new Date();
+
+            const formatOptions = {
+                weekday: "short",
+                year: "numeric",
+                month: "short",
+                day: "numeric",
+                hour: "numeric",
+                minute: "2-digit",
+                second: "2-digit"
+            };
+
+            document.getElementById("current-date-time").textContent =
+                currentDate.toLocaleString("en-US", formatOptions);
+        }
+
+        displayDateTime();
+
+        setInterval(displayDateTime, 1000);
+    </script>
+</body>
+</html> 
